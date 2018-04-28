@@ -10,8 +10,8 @@ PushPush is a “sliding blocks” game with the following rules:
 
 # **2. Reduction Proof: PushPush is NP-Hard**
 ### Terminology
-* Gadget: a small tool that has a particular function
-* One-way Gadget: the robot can travel from x to y, but not from y to x. Once the robot has travelled from x to y, however, it can move from y to x
+* **Gadget**: a small tool that has a particular function
+* **One-way Gadget**: the robot can travel from x to y, but not from y to x. Once the robot has travelled from x to y, however, it can move from y to x
 
-[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/image1.jpg]]
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/image1.jpg]] [[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/image2.jpg]]
 
