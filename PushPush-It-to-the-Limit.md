@@ -37,5 +37,6 @@ _(one block is pushed into the wire so the robot can pass the clause)_
   * A variable gadget begins with a Fork Gadget, followed by two paths (F or T), each with attached wires exiting to the right
   * Then it merges the the T and F paths via One-Way gadget, which prevents the robot from traveling both paths
 
-
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/7.jpg]]
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/8.jpg]]
 
