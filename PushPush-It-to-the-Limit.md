@@ -81,7 +81,7 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 
 # 5. Our Team
 ### Hafsah Hanif:
-    Hafsah is a sophomore Computer Science and Government double major at Smith College. Her contribution to this project includes but not limited to: making the presentation, creating clear diagram illustration, making animation demo. Hafsah is also the quality assurance of this project. She looked over all our works to make sure that there is no logic flaw, grammar mistake, and inappropriate citations. 
+Hafsah is a sophomore Computer Science and Government double major at Smith College. Her contribution to this project includes but not limited to: making the presentation, creating clear diagram illustration, making animation demo. Hafsah is also the quality assurance of this project. She looked over all our works to make sure that there is no logic flaw, grammar mistake, and inappropriate citations. 
 
 ### Georgina Xu: 
-    Georgina is a sophomore Computer Science major at Smith College. 
+Georgina is a sophomore Computer Science major at Smith College. 
