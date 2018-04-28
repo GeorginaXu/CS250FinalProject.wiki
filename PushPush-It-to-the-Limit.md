@@ -58,4 +58,5 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 ***
 
 ### Reflection
-* We think the reduction proof is pretty easy to understand, as it echos with what we have learnt about SAT in class. In addition, the proof is really clear and easy to follow step-by-step because it uses lots of graphs. The visual illustration corresponds with the actual interface of PushPush game and makes it easier for readers to understand how the robot moves. 
+* The reduction proof is pretty easy to understand, as it echos with what we have learnt about SAT in class 
+* In addition, the proof is really clear to follow step-by-step because it uses lots of graphs. The visual illustration successfully reminds readers of the actual interface of "PushPush" game and thus makes it easier for readers to understand how the robot moves. 
