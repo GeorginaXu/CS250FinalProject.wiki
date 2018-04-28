@@ -64,3 +64,6 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 
 * The result of the paper satisfied our objective for this project. The reduction proof in this paper provided a strong foundation for all future works that tried to prove the complexity of arcade games.
 * With the understanding of the proof technique in this paper, we further read the proofs about the NP-hardness of Super Mario Bros, Donkey Kong, and several other classical Nintendo games. More and more video games were proved to be computationally hard, and this area of study has attracted much more attention in academia. 
+
+* An area for future improvement can be expanding the reduction proof to 2D. In 3D, the crossover between two paths are not in the same dimension and thus it is not fully discussed. If the topic is expanded to PushPush in 2D, more discussion and proofs about the crossover are needed. 
+* Another area for future improvement can be eliminating some constraints on the robot. For example, in this paper, the robot is constrained to "only push 1 block at one time." If this constraint is taken away, the problem and model will become more complicated; it will be interesting to see if the reduction proof still holds without the constraints.
