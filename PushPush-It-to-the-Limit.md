@@ -81,7 +81,7 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 
 # 5. Our Team
 ### Hafsah Hanif:
-Hafsah is a sophomore Computer Science and Government double major at Smith College. Her contribution to this project includes but not limited to: making the presentation, creating clear diagram illustration, making animation demo. Hafsah is also the quality assurance of this project. She looked over all our works to make sure that there is no logic flaw, grammar mistake, and inappropriate citations. 
+Hafsah is a sophomore Computer Science and Government double major at Smith College. Her contribution to this project includes but not limited to: making the presentation slides, creating clear diagram illustration, making animation demo for reduction proof. Hafsah is also the quality assurance of this project. She is responsible for looking over all our works and making sure that there is no logic flaw, grammar mistake, and inappropriate citations. 
 
 ### Georgina Xu: 
 Georgina is a sophomore Computer Science major at Smith College. Her contribution to this project includes creating the Wiki page that you are reading right now. She also met up with professor Joseph O'Rourke to discuss more about the paper the reduction proof. Moreover, as an experienced player of arcade video games, Georgina helped scope the project by explaining the game to the team and making sure that it is easy to understand for everyone.
