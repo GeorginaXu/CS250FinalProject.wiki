@@ -57,7 +57,7 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 
 ***
 
-### Reflection
+# 3. Reflection
 * The reduction proof is pretty easy to understand, as it echos with what we have learnt about SAT in class. 
 * In addition, the proof is really clear to follow step-by-step because it uses lots of graphs. The visual illustration successfully reminds readers of the actual interface of "PushPush" game and thus makes it easier for readers to understand how the robot behaves in the model.
 * The terminology, such as gadgets and variable components, were confusing at first. However, the author of the paper, professor Joseph O'Rourke, was really nice and helpful. We scheduled an individual meeting with him; he explained the definition to us and elaborated more on the proof.
@@ -70,7 +70,7 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 
 ***
 
-### Reference
+# 4. Reference
 * [O'Rourke, Joseph and The Smith Problem Solving Group, "PushPush is NP-Hard in 3D" (1999).          Computer Science: Faculty Publications. 73.](http://scholarworks.smith.edu/csc_facpubs/73) 
 
 * [Demaine, Martin L.; Demaine, Erik D.; O'Rourke, Joseph,  “PushPush and Push-1 are NP-hard in  2D.” In Proceedings of the 12th Annual Canadian Conference on Computational Geometry, August 2000, pages 211–219.](https://arxiv.org/abs/cs/0007021)
@@ -79,5 +79,8 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 
 ***
 
-### Our Team
+# 5. Our Team
+### Hafsah Hanif:
 
+
+### Georgina Xu: 
