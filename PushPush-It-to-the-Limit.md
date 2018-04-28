@@ -67,3 +67,9 @@ Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1
 
 * An area for future improvement can be expanding the reduction proof to 2D. In 3D, the crossover between two paths are not in the same dimension and thus it is not fully discussed. If the topic is expanded to PushPush in 2D, more discussion and proofs about the crossover are needed. 
 * Another area for future improvement can be eliminating some constraints on the robot. For example, in this paper, the robot is constrained to "only push 1 block at one time." If this constraint is taken away, the problem and model will become more complicated; it will be interesting to see if the reduction proof still holds without the constraints.
+
+***
+
+### Reference
+* [O'Rourke, Joseph and The Smith Problem Solving Group, "PushPush is NP-Hard in 3D" (1999).          Computer Science: Faculty Publications. 73.](http://scholarworks.smith.edu/csc_facpubs/73) 
+
