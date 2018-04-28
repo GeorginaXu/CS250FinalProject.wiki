@@ -20,4 +20,5 @@ PushPush is a “sliding blocks” game with the following rules:
 
 [[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/3.jpg]]
 [[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/4.jpg]]
-``
+***
+
