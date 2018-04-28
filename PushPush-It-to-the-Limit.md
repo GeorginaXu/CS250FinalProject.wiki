@@ -13,5 +13,5 @@ PushPush is a “sliding blocks” game with the following rules:
 * Gadget: a small tool that has a particular function
 * One-way Gadget: the robot can travel from x to y, but not from y to x. Once the robot has travelled from x to y, however, it can move from y to x
 
-![](https://drive.google.com/open?id=1j8Ron5cWyV6te8FHczbCBfne1ogqxqgv)
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/image1.jpg]]
 
