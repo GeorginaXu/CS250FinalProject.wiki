@@ -52,3 +52,5 @@ To go from the Starting position s to the Destination t, the robot must follow t
 * First, the robot must go through each Variable Gadget one by one
 * Then it follows the wire from x3 to C1
 * it must successfully go through all Clauses
+
+Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1 ∨ ¬x2) ∧ (¬x1 ∨ x2 ∨ x3) ∧ (¬x1 ∨ ¬x3) has a satisfiable assignment. On the other direction, there exists a satisfiable assignment for SAT if the robot can successfully go from s to t, as all variable gadgets are satisfied. 
