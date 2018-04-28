@@ -34,8 +34,8 @@ _(one block is pushed into the wire so the robot can pass the clause)_
 ***
 
 * **Variable-Setting Component**:
-* A variable gadget begins with a Fork Gadget, followed by two paths (F or T), each with attached wires exiting to the right
-* Then it merges the the T and F paths via One-Way gadget, which prevents the robot from traveling both paths
+  * A variable gadget begins with a Fork Gadget, followed by two paths (F or T), each with attached wires exiting to the right
+  * Then it merges the the T and F paths via One-Way gadget, which prevents the robot from traveling both paths
 
 
 
