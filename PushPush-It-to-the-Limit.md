@@ -17,3 +17,6 @@ PushPush is a “sliding blocks” game with the following rules:
 
 * **Fork Gadget**: the robot can move from x to y, or from x to z. However, if the robot chooses (x → y) then it cannot move from (x → z); If the robot moves from (x → z), then it cannot move from (x → y)
 
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/3.jpg]]
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/4.jpg]]
+
