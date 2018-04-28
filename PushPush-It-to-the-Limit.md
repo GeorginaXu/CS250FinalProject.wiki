@@ -1,0 +1,14 @@
+# **1. Introduction**
+### What is PushPush Game?
+PushPush is a “sliding blocks” game with the following rules:
+* A robot pushes blocks to move between given start and finish (goal) positions
+* The robot can only push 1 block at a time
+* Each block slides the full extent of the available empty space in the direction it was pushed
+
+
+# **2. Reduction Proof: PushPush is NP-Hard**
+### Terminology
+* Gadget: a small tool that has a particular function
+* One-way Gadget: the robot can travel from x to y, but not from y to x. Once the robot has travelled from x to y, however, it can move from y to x
+
+
