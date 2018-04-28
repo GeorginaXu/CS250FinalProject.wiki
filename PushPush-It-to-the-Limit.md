@@ -39,4 +39,6 @@ _(one block is pushed into the wire so the robot can pass the clause)_
 
 [[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/7.jpg]]
 [[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/8.jpg]]
+***
 
+### Reduction: SAT ≤p PushPush
