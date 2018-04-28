@@ -22,3 +22,9 @@ PushPush is a “sliding blocks” game with the following rules:
 [[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/4.jpg]]
 ***
 
+* **Clause Component**: The robot can pass from x to y of a clause component if at least one block is pushed into it along an attached wire (a, b, or c)
+
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/5.jpg]]
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/6.jpg]]
+***
+
