@@ -44,6 +44,7 @@ _(one block is pushed into the wire so the robot can pass the clause)_
 ### Reduction: SAT ≤p PushPush
 [[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/9.jpg]]
 
-The graph above demonstrates the complete reduction model for PushPush, which is constructed by 3 variables and 4 clauses. The SAT formula we use here is (x1 ∨ x2) ∧ (x1 ∨ ¬x2) ∧ (¬x1 ∨ x2 ∨ x3) ∧ (¬x1 ∨ ¬x3).
+The graph above demonstrates the complete reduction model for PushPush, which is constructed by 3 variables and 4 clauses. The SAT formula we use here is:
+**(x1 ∨ x2) ∧ (x1 ∨ ¬x2) ∧ (¬x1 ∨ x2 ∨ x3) ∧ (¬x1 ∨ ¬x3)**
 
 To go from s to t, the robot must follow the path below: First, the robot must go through each Variable Gadget one by one, and then it follows the wire from x3 to C1, and it must successfully go through all Clauses. 
