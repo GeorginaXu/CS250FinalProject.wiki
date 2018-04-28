@@ -5,10 +5,13 @@ PushPush is a “sliding blocks” game with the following rules:
 * The robot can only push 1 block at a time
 * Each block slides the full extent of the available empty space in the direction it was pushed
 
+![](http://3.bp.blogspot.com/-E3D_HW-yG_g/UDq1WmzAP0I/AAAAAAAABEU/DSbwf6MNOdk/s1600/yoshio.jpg)
+***
 
 # **2. Reduction Proof: PushPush is NP-Hard**
 ### Terminology
 * Gadget: a small tool that has a particular function
 * One-way Gadget: the robot can travel from x to y, but not from y to x. Once the robot has travelled from x to y, however, it can move from y to x
 
+![](https://drive.google.com/open?id=1j8Ron5cWyV6te8FHczbCBfne1ogqxqgv)
 
