@@ -48,4 +48,7 @@ The graph above demonstrates the complete reduction model for PushPush, which is
 
 **(x1 ∨ x2) ∧ (x1 ∨ ¬x2) ∧ (¬x1 ∨ x2 ∨ x3) ∧ (¬x1 ∨ ¬x3)**
 
-To go from s to t, the robot must follow the path below: First, the robot must go through each Variable Gadget one by one, and then it follows the wire from x3 to C1, and it must successfully go through all Clauses. 
+To go from the Starting position s to the Destination t, the robot must follow the path below: 
+* First, the robot must go through each Variable Gadget one by one
+* Then it follows the wire from x3 to C1
+* it must successfully go through all Clauses
