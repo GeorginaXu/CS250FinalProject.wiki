@@ -54,3 +54,8 @@ To go from the Starting position s to the Destination t, the robot must follow t
 * it must successfully go through all Clauses
 
 Thus, the robot can only go from s to t when the SAT formula (x1 ∨ x2) ∧ (x1 ∨ ¬x2) ∧ (¬x1 ∨ x2 ∨ x3) ∧ (¬x1 ∨ ¬x3) has a satisfiable assignment. On the other direction, there exists a satisfiable assignment for SAT if the robot can successfully go from s to t, as all variable gadgets are satisfied. 
+
+***
+
+### Reflection
+* We think the reduction proof is pretty easy to understand, as it echos with what we have learnt about SAT in class. In addition, the proof is really clear and easy to follow step-by-step because it uses lots of graphs. The visual illustration corresponds with the actual interface of PushPush game and makes it easier for readers to understand how the robot moves. 
