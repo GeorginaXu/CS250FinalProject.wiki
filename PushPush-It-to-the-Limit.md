@@ -42,7 +42,7 @@ _(one block is pushed into the wire so the robot can pass the clause)_
 ***
 
 ### Reduction: SAT ≤p PushPush
-[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/9.jpg]]
+[[https://github.com/GeorginaXu/CS250FinalProject/blob/master/Desktop/CS250/finalProject/10.jpg]]
 
 The graph above demonstrates the complete reduction model for PushPush, which is constructed by 3 variables and 4 clauses. The SAT formula we use here is:
 
